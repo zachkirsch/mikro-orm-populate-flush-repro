@@ -1,6 +1,6 @@
 ## Changes are ignored to entity managed with em.persist() after em.flush() is called
 
-Issue: \<TODO\>
+Issue: https://github.com/mikro-orm/mikro-orm/issues/6804
 
 To run the failing test:
 
